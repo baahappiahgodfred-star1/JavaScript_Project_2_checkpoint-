@@ -32,4 +32,7 @@ This helped me practice writing functions and using loops, conditions, and array
 ---
 
 ## Conclusion
-This checkpoint was useful to understand how to solve different types of problems using JavaScript.
+This checkpoint was useful to understand how to solve different types of problems using JavaScript. 
+
+## Author
+**Godfred Appiah Baah**
